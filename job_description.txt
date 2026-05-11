@@ -1,0 +1,1 @@
+We are seeking a Backend Software Engineering Intern. The ideal candidate must have strong programming skills in Python and SQL. Experience with cloud platforms like AWS or Azure is highly required. Knowledge of REST APIs, Git, and Agile workflows is a strong plus. Must be a dedicated team player.
